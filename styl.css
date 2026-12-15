@@ -1,0 +1,78 @@
+
+:root {
+  --primary: #4F46E5;
+  --secondary: #14B8A6;
+  --bg: #F8FAFC;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+}
+
+/* ce qui concerne la bareNav */
+.bg-studyflow { background: var(--primary); }
+.navbar .nav-link.active {
+  color: white;
+  border-bottom: 2px solid var(--secondary);
+}
+
+/* Btn*/
+.btn-studyflow {
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+}
+.btn-studyflow:hover { background: var(--secondary); }
+
+/* Cartes */
+
+.card, .jour-carte {
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  background: #d3e7e4;
+
+}
+.card { box-shadow: 0 2px 6px #0000000d; }
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary);
+}
+
+.progress { height: 10px; }
+.progress-bar { background: var(--primary); }
+
+/* Bdgs */
+.badge-urgent { background: #EF4444; }
+.badge-attention { background: #F59E0B; }
+.badge-ok { background: #22C55E; }
+
+.fait { text-decoration: line-through; }
+.chapitre {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Planning */
+.jour-carte {
+  display: flex;
+  gap: 14px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+.jour-aujourdhui { border: 2px solid var(--primary); }
+.jour-date { width: 60px; text-align: center; }
+.jour-date strong { display: block; }
+.jour-contenu { flex: 1; }
+
+.point { width: 10px; height: 10px; border-radius: 50%; }
+.matiere-0 { background: #4F46E5; }
+.matiere-1 { background: #14B8A6; }
+.matiere-2 { background: #EC4899; }
+.matiere-3 { background: #0EA5E9; }
+
+/* Filtres et veille */
+.btn-filtre.actif { background: var(--primary); color: white; }
+.etiquette-veille { background: #FEF3C7; color: #92400E; }
