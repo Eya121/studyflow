@@ -1,19 +1,17 @@
-a<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>StudyFlow - Planning</title>
 
-  <!-- Bootstrap 5 (CSS) -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Notre CSS personnalisé -->
   <link rel="stylesheet" href="styl.css">
-  <!-- Icône de l'onglet du navigateur -->
   <link rel="icon" type="image/png" href="logo.png">
 </head>
 <body>
 
+  <!-- Barre de navigation : logo AVANT le titre -->
   <nav class="navbar navbar-expand-md navbar-dark bg-studyflow">
     <div class="container">
       <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
@@ -21,7 +19,6 @@ a<!DOCTYPE html>
         StudyFlow
       </a>
 
-      <!-- Bouton hamburger pour les petits écrans -->
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
               data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
         <span class="navbar-toggler-icon"></span>
@@ -29,8 +26,8 @@ a<!DOCTYPE html>
 
       <div class="collapse navbar-collapse" id="menu">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link " href="index.html">Accueil</a></li>
-          <li class="nav-item"><a class="nav-link " href="examens.html">Examens</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="examens.html">Examens</a></li>
           <li class="nav-item"><a class="nav-link active" href="planning.html">Planning</a></li>
         </ul>
       </div>
@@ -41,8 +38,7 @@ a<!DOCTYPE html>
 
     <h1 class="h3 mb-3">Planning de révision</h1>
 
-    <!-- ========== STATISTIQUES (remplies par planning.js) ==========
-         Elles suivent le filtre choisi : toutes les matières ou une seule -->
+    <!-- Statistiques (elles suivent le filtre choisi) -->
     <section class="row g-3 mb-4">
       <div class="col-12 col-md-4">
         <div class="card h-100">
@@ -65,7 +61,6 @@ a<!DOCTYPE html>
           <div class="card-body">
             <p class="text-muted mb-1">Progression</p>
             <p class="fs-3 fw-bold mb-2" id="stat-pourcentage">0 %</p>
-            <!-- Barre de progression Bootstrap : planning.js change la largeur (width) -->
             <div class="progress">
               <div class="progress-bar" id="barre-progression" role="progressbar" style="width: 0%"></div>
             </div>
@@ -74,28 +69,25 @@ a<!DOCTYPE html>
       </div>
     </section>
 
-    <!-- ========== FILTRES PAR MATIÈRE (boutons créés par planning.js) ========== -->
+    <!-- Boutons de filtre (créés par planning.js) -->
     <div class="d-flex flex-wrap gap-2 mb-4" id="filtres">
       <button type="button" class="btn btn-outline-secondary btn-sm btn-filtre actif" data-matiere="toutes">
         Toutes les matières
       </button>
     </div>
 
-    <!-- ========== LISTE DES JOURS (remplie par planning.js) ========== -->
+    <!-- Cartes des jours (créées par planning.js) -->
     <section id="liste-jours">
       <p class="text-muted">Aucun planning. Ajoutez d'abord un examen.</p>
     </section>
 
   </main>
 
-  <!-- ========== PIED DE PAGE ========== -->
   <footer class="text-center text-muted py-3 mt-5 border-top">
-    <small> With StudyFlow  Plan. Learn. Succeed</small>
+    <small>with StudyFlow – Plan. Learn. Succeed. </mall>
   </footer>
 
-  <!-- Bootstrap 5 (JavaScript) : nécessaire pour le menu hamburger -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- Nos scripts JavaScript -->
   <script src="storage.js"></script>
   <script src="planning.js"></script>
 </body>
